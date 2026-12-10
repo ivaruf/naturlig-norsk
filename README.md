@@ -7,9 +7,9 @@
 
 **En skill som lærer Claude å skrive norsk som ikke høres oversatt ut.**
 
-Claude skriver godt norsk. Likevel blir det av og til litt stivt eller litt for engelsk, særlig i oversatte tekster:
-«bookingsystemet» der en norsk avsender ville skrevet «bestillingssystemet», eller «skape verdi for brukerne» der det
-er bedre å si hva brukerne faktisk får. Med Naturlig norsk jobber Claude som en erfaren språkrådgiver. Claude finner
+Claude skriver godt norsk. Likevel bommer det av og til på ordvalget, særlig i oversatte tekster: «nådde dessverre
+ikke opp» i et vedtak der det heter «ikke innvilget», eller «skape verdi for brukerne» der det er bedre å si hva
+brukerne faktisk får. Med Naturlig norsk jobber Claude som en erfaren språkrådgiver. Claude finner
 ut hva teksten skal oppnå og hvem den er til, skriver slik en norsk avsender ville formulert seg, og sjekker etterpå
 mot kilden at fakta og nyanser er bevart.
 
