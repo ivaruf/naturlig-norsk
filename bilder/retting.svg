@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <!-- Transparent beyond the rounded paper-coloured card. -->
+  <rect x="24" y="24" width="592" height="592" rx="40" fill="#eee8d9"/>
+  <g transform="rotate(-7 320 320)">
+    <rect x="130" y="100" width="364" height="450" rx="5" fill="#d8cfba"/>
+    <rect x="120" y="88" width="364" height="450" rx="5" fill="#f7f2e5"/>
+    <!-- Text is represented solely by quiet bars. -->
+    <g fill="#a4aaa3">
+      <rect x="161" y="139" width="143" height="9" rx="4.5"/>
+      <rect x="161" y="182" width="242" height="6" rx="3"/>
+      <rect x="161" y="201" width="195" height="6" rx="3"/>
+      <rect x="161" y="220" width="253" height="6" rx="3"/>
+      <rect x="161" y="276" width="44" height="7" rx="3.5"/>
+      <rect x="218" y="276" width="123" height="7" rx="3.5"/>
+      <rect x="354" y="276" width="58" height="7" rx="3.5"/>
+      <rect x="161" y="298" width="234" height="6" rx="3"/>
+      <rect x="161" y="320" width="173" height="6" rx="3"/>
+      <rect x="161" y="361" width="249" height="6" rx="3"/>
+      <rect x="161" y="383" width="216" height="6" rx="3"/>
+      <rect x="161" y="405" width="244" height="6" rx="3"/>
+      <rect x="161" y="427" width="187" height="6" rx="3"/>
+      <rect x="161" y="475" width="92" height="6" rx="3"/>
+    </g>
+    <!-- A single strike and an abstract, wordless handwritten correction. -->
+    <g fill="none" stroke="#b34f43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m214 281 132-5"/>
+      <path d="M229 259q9-18 13-11t11 0q10-14 12-6t12 1q9-10 12-3t13-3q6-7 9-1t14-3"/>
+      <path d="m211 267 7-9 4 7"/>
+    </g>
+  </g>
+  <!-- The same fountain pen as in the study, laid diagonally on the page. -->
+  <g transform="rotate(30 451 380)">
+    <rect x="440" y="244" width="22" height="206" rx="10" fill="#193d46"/>
+    <path fill="#42636a" d="M444 267h5v151h-5z"/>
+    <rect x="439" y="245" width="24" height="67" rx="10" fill="#244b53"/>
+    <path d="M455 254v43q0 7-5 7" fill="none" stroke="#b39a65" stroke-width="3" stroke-linecap="round"/>
+    <path fill="#b39a65" d="M439 307h24v6h-24zM441 439h20v8h-20zM442 451h18l4 17-13 28-13-28z"/>
+    <path d="M451 464v26" stroke="#193d46" stroke-width="2"/>
+    <circle cx="451" cy="465" r="2.5" fill="#193d46"/>
+  </g>
+  <!-- Low reading glasses, with folded arms and open, unfilled lenses. -->
+  <g transform="rotate(12 278 437)" fill="none" stroke="#244b53" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m177 423 24-63q5-13 19-9m158 72-25-63q-5-13-19-9" stroke-width="6"/>
+    <path d="m174 421 89 2-4 47q-5 20-41 20-35-1-39-22zm116 2 89-2-5 47q-4 21-39 22-36 0-41-20z" stroke-width="7"/>
+    <path d="M263 432q13-13 27 0m-124-10 9 1m204 0 9-1" stroke-width="6"/>
+  </g>
+</svg>
