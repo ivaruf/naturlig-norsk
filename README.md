@@ -18,13 +18,11 @@ mot kilden at fakta og nyanser er bevart.
 Lim inn dette i Claude Code:
 
 ```text
-Installer skillen naturlig-norsk:
-klon https://github.com/ivaruf/naturlig-norsk
-til ~/.claude/skills/naturlig-norsk,
-og vis meg SKILL.md når den er på plass.
+Last ned https://raw.githubusercontent.com/ivaruf/naturlig-norsk/main/SKILL.md
+til ~/.claude/skills/naturlig-norsk/SKILL.md
 ```
 
-Claude Code ber deg som regel godkjenne `git clone` først. Vil du heller installere selv, se
+Claude Code ber deg som regel godkjenne nedlastingen. Vil du heller gjøre det selv, se
 [Installer selv](#installer-selv).
 
 ## Hva den hjelper med
@@ -122,18 +120,18 @@ Uten skillen forsvant hilsenen på slutten. Med skillen beholdt Claude både hil
 
 ## Installer selv
 
-Hele skillen er én kort fil, [`SKILL.md`](SKILL.md). Les den gjerne først.
+Hele skillen er én kort fil, [`SKILL.md`](SKILL.md). Les den gjerne først. Last ned
+[fila](https://raw.githubusercontent.com/ivaruf/naturlig-norsk/main/SKILL.md) og legg den i
+`~/.claude/skills/naturlig-norsk/`, eller gjør begge deler med én kommando:
 
 ```sh
-git clone https://github.com/ivaruf/naturlig-norsk.git \
-  ~/.claude/skills/naturlig-norsk
+curl --create-dirs -fsSLo ~/.claude/skills/naturlig-norsk/SKILL.md \
+  https://raw.githubusercontent.com/ivaruf/naturlig-norsk/main/SKILL.md
 ```
 
-Claude Code finner skillen av seg selv og bruker den når oppgaven gjelder norsk tekst. Du oppdaterer med
-`git -C ~/.claude/skills/naturlig-norsk pull`.
-
-Skal den bare gjelde i ett prosjekt, kloner du til `.claude/skills/naturlig-norsk` i prosjektmappen i stedet. Uten
-git kan du laste ned `SKILL.md` og legge den i `~/.claude/skills/naturlig-norsk/`.
+Claude Code finner skillen av seg selv og bruker den når oppgaven gjelder norsk tekst. Kjør samme kommando igjen
+når du vil oppdatere. Skal skillen bare gjelde i ett prosjekt, legger du fila i `.claude/skills/naturlig-norsk/` i
+prosjektmappen i stedet.
 
 ### Alltid med (valgfritt)
 
