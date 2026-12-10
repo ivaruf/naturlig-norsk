@@ -21,7 +21,7 @@ Velg den som passer best til betydningen, mottakeren og tonen.
 Les den norske teksten for seg og rett opp oversettelsespreg. Sjekk deretter mot kilden at fakta, forbehold,
 styrkegrad og viktige nyanser er bevart. Behold navn, tall, lenker og tekniske plassholdere.
 
-Ved språkvask, behold stemmen til den som skrev teksten og tilpass omfanget til oppdraget. Ved tvil om rettskriving
+Ved språkvask skal du beholde stemmen til den som skrev teksten, og tilpasse omfanget til oppdraget. Ved tvil om rettskriving
 eller fagtermer, bruk Ordbøkene, Språkrådet eller relevante norske fagkilder når du kan slå opp. Be om kontekst hvis
 den kan endre betydningen vesentlig.
 
