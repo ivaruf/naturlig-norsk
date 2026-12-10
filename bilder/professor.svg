@@ -62,7 +62,8 @@
   <g fill="none" stroke="#244b53" stroke-width="4">
     <path d="m660 232 37 5-3 20q-20 9-31-6zm45 7 35 5-4 17q-18 8-29-5zM696 242l10 2m-47-9-12-4"/>
   </g>
-  <path d="m711 251-4 15 8 2m-22 12q10 8 21 2" fill="none" stroke="#9a715b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M702 249c0 9 8 12 11 17 4 7-7 9-13 3 5-4-1-13 2-20z" fill="#d1ab8e"/>
+  <path d="M693 280q10 8 21 2" fill="none" stroke="#9a715b" stroke-width="3" stroke-linecap="round"/>
   <!-- Desk lamp: a broad shade and a spare articulated stem. -->
   <path d="M424 487h63m-31-1-17-124 48-102" fill="none" stroke="#244b53" stroke-width="10" stroke-linecap="round"/>
   <circle cx="439" cy="362" r="10" fill="#b39a65"/>
