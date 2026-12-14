@@ -15,7 +15,7 @@ mot kilden at fakta og nyanser er bevart.
 
 ## Kom raskt i gang
 
-Lim inn dette i Claude Code:
+Lim inn dette i Claude:
 
 ```text
 Last ned https://raw.githubusercontent.com/ivaruf/naturlig-norsk/main/SKILL.md
